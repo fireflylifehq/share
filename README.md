@@ -1,2 +1,2 @@
 # share
-Encrypted, shareable static review pages (StatiCrypt-protected). Self-contained; isolated from other repos; safe to delete or edit anytime.
+Encrypted, self-contained static review pages. Each item under r/<slug>/ is StatiCrypt-protected. Safe to delete or edit anytime.
